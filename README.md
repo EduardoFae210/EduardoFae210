@@ -31,20 +31,14 @@
       <p><code>C++</code> <code>PostgreSQL</code> <code>SQL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/EduardoFae210/inventario-ti-cpp">Inventário de TI</a></h3>
-      <p>Aplicação de terminal para organizar equipamentos de TI e praticar fundamentos de programação com um contexto próximo da rotina de suporte.</p>
-      <p><strong>Destaques:</strong> cadastro, busca, filtros, atualização de status, validação de entradas e organização em funções.</p>
-      <p><code>C++</code> <code>CLI</code> <code>Algoritmos</code> <code>Arrays</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/EduardoFae210/turma-track-cpp">TurmaTrack</a></h3>
       <p>Sistema de terminal para cadastrar alunos, registrar notas e analisar o desempenho de uma turma.</p>
       <p><strong>Destaques:</strong> funções, struct, vetores, matriz de notas, busca sequencial, Bubble Sort e relatórios.</p>
       <p><code>C++</code> <code>CLI</code> <code>Vetores</code> <code>Matrizes</code> <code>Algoritmos</code></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/EduardoFae210/portfolio-pessoal-v2">Portfólio Pessoal</a></h3>
       <p>Experiência web responsiva que apresenta minha trajetória, meus projetos e as tecnologias que fazem parte da minha formação.</p>
       <p><strong>Destaques:</strong> design responsivo, modo claro/escuro e publicação contínua pelo GitHub Pages.</p>
