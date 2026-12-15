@@ -1,87 +1,100 @@
 <div align="center">
-  <img src="./github-profile-hero.png" width="100%" alt="Ilustração de algoritmos, estruturas de dados e bancos de dados conectados" />
-
-  <h1>Eduardo Faé Zanchet</h1>
-
-  <p><strong>Transformo o que estudo em software que funciona, pode ser testado e é fácil de explicar.</strong></p>
+  <img src="./github-profile-hero.png" width="100%" alt="Eduardo Faé Zanchet — Ciência da Computação, do algoritmo à produção" />
 
   <p>
-    Estudante de Ciência da Computação na UPF · C++ · PostgreSQL · Desenvolvimento de Software
+    Estudante de Ciência da Computação na <strong>UPF</strong> · Passo Fundo, RS · <strong>aberto a estágio em desenvolvimento</strong>
   </p>
 
   <p>
-    <a href="https://eduardofae210.github.io/portfolio-pessoal-v2/"><strong>Portfólio</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/eduardofaezanchet/"><strong>LinkedIn</strong></a>
-    &nbsp;·&nbsp;
-    <a href="mailto:eduardofae21@gmail.com"><strong>Contato</strong></a>
+    <a href="https://eduardofae210.github.io/portfolio-pessoal-v2/"><img src="https://img.shields.io/badge/Portfólio-0a0a0b?style=for-the-badge&logo=googlechrome&logoColor=7ee2b8" alt="Portfólio" /></a>
+    <a href="https://www.linkedin.com/in/eduardofaezanchet/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=7ee2b8" alt="LinkedIn" /></a>
+    <a href="mailto:eduardofae21@gmail.com"><img src="https://img.shields.io/badge/E--mail-0a0a0b?style=for-the-badge&logo=gmail&logoColor=7ee2b8" alt="E-mail" /></a>
   </p>
 </div>
 
 ---
 
-## Projetos que contam minha evolução
+### Sobre mim
+
+Transformo o que estudo em software que funciona, pode ser testado e é fácil de explicar. Levo fundamentos de **algoritmos, estruturas de dados e banco de dados** para projetos reais — do terminal em C++ a um e-commerce publicado e em produção.
+
+```text
+curso   → Bacharelado em Ciência da Computação (UPF, 2026 — 2029)
+foco    → Desenvolvimento de Sistemas
+stack   → C++ · Python · PostgreSQL · JavaScript · Git
+inglês  → B2 (CEFR)
+status  → aberto a estágio ✓
+```
+
+### Em produção
+
+<a href="https://goldimportss.com.br"><img src="./gold-imports.jpg" width="100%" alt="Página inicial da Gold Imports" /></a>
+
+**[Gold Imports](https://goldimportss.com.br)** — e-commerce de chuteiras e tênis importados, no ar. Conduzi o projeto do levantamento de requisitos com o cliente até a publicação: catálogo com mais de 1.800 produtos e filtros, banco PostgreSQL no Supabase, painel administrativo, deploy na Cloudflare e pedido finalizado pelo WhatsApp. Desenvolvimento assistido por IA (Claude), com revisão e testes em cada entrega.
+
+`Supabase` `PostgreSQL` `Cloudflare` `React Router` `TypeScript`
+
+### Projetos acadêmicos
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EduardoFae210/tech-store-system">Tech Store System</a></h3>
-      <p>Sistema de gerenciamento de uma loja de informática com aplicação em C++, banco PostgreSQL e protótipo web.</p>
-      <p><strong>Destaques:</strong> vendas com múltiplos itens, validação e atualização de estoque, busca, ordenação, modelagem relacional e consultas SQL.</p>
-      <p><code>C++</code> <code>PostgreSQL</code> <code>SQL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/EduardoFae210/tech-store-system">Tech Store System</a></h4>
+      <p>Gestão de loja de informática: vendas com vários itens, estoque, busca, ordenação e banco relacional modelado do conceitual ao físico.</p>
+      <p><code>C++</code> <code>PostgreSQL</code> <code>JS</code></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/EduardoFae210/turma-track-cpp">TurmaTrack</a></h3>
-      <p>Sistema de terminal para cadastrar alunos, registrar notas e analisar o desempenho de uma turma.</p>
-      <p><strong>Destaques:</strong> funções, struct, vetores, matriz de notas, busca sequencial, Bubble Sort e relatórios.</p>
-      <p><code>C++</code> <code>CLI</code> <code>Vetores</code> <code>Matrizes</code> <code>Algoritmos</code></p>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/EduardoFae210/turma-track-cpp">TurmaTrack</a></h4>
+      <p>Desempenho de uma turma no terminal: matriz de notas, médias, situação acadêmica e ranking com Bubble Sort implementado à mão.</p>
+      <p><code>C++</code> <code>Algoritmos</code></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/EduardoFae210/portfolio-pessoal-v2">Portfólio Pessoal</a></h3>
-      <p>Experiência web responsiva que apresenta minha trajetória, meus projetos e as tecnologias que fazem parte da minha formação.</p>
-      <p><strong>Destaques:</strong> design responsivo, modo claro/escuro e publicação contínua pelo GitHub Pages.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/EduardoFae210/inventario-ti-cpp">Inventário de TI</a></h4>
+      <p>Cadastro, busca, filtros e status de equipamentos, com validação de entradas que não trava o programa.</p>
+      <p><code>C++</code> <code>CLI</code></p>
     </td>
   </tr>
 </table>
 
-## Toolbox
+Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
 
-<div align="center">
+### Construindo agora
 
-![C++](https://img.shields.io/badge/C%2B%2B-0D1526?style=for-the-badge&logo=cplusplus&logoColor=25D9FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1526?style=for-the-badge&logo=postgresql&logoColor=25D9FF)
-![SQL](https://img.shields.io/badge/SQL-0D1526?style=for-the-badge&logo=databricks&logoColor=25D9FF)
-![Python](https://img.shields.io/badge/Python-0D1526?style=for-the-badge&logo=python&logoColor=25D9FF)
-![Git](https://img.shields.io/badge/Git-0D1526?style=for-the-badge&logo=git&logoColor=25D9FF)
-![GitHub](https://img.shields.io/badge/GitHub-0D1526?style=for-the-badge&logo=github&logoColor=25D9FF)
-![HTML5](https://img.shields.io/badge/HTML5-0D1526?style=for-the-badge&logo=html5&logoColor=25D9FF)
-![CSS3](https://img.shields.io/badge/CSS3-0D1526?style=for-the-badge&logo=css3&logoColor=25D9FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1526?style=for-the-badge&logo=javascript&logoColor=25D9FF)
+- [ ] **Estruturas de dados do zero (C++)** — lista, pilha, fila, árvore e tabela hash, com testes e comparação de desempenho
+- [ ] **API de cotações de grãos (Python + PostgreSQL)** — API REST com testes, Docker e integração contínua
+- [ ] **Classificador de imagens (IA)** — identificação de doenças em folhas a partir de fotos
 
-</div>
-
-## Como eu construo
+### Como eu construo
 
 ```mermaid
 flowchart LR
-    A[Estudo um conceito] --> B[Aplico em um problema real]
+    A[Estudo o conceito] --> B[Aplico em um problema real]
     B --> C[Construo uma versão funcional]
     C --> D[Testo e encontro limites]
-    D --> E[Documento o aprendizado]
+    D --> E[Documento no README]
     E --> A
 ```
 
-Não uso meus repositórios apenas como armazenamento de código. Quero que cada um mostre **o problema**, **as decisões**, **o que já funciona** e **o próximo passo**.
+Cada repositório mostra **o problema**, **as decisões**, **o que já funciona** e **o próximo passo**.
 
-## Além do código
+### Ferramentas
 
-- Experiência prática com montagem e manutenção de computadores, Windows, drivers, BIOS/UEFI e diagnóstico básico.
-- Inglês intermediário-avançado para leitura técnica, documentação e comunicação.
-- Interesse em suporte, desenvolvimento de software, dados e resolução estruturada de problemas.
-- Disponibilidade para estágio presencial em Passo Fundo ou remoto.
+![C++](https://img.shields.io/badge/C%2B%2B-0a0a0b?style=flat-square&logo=cplusplus&logoColor=7ee2b8)
+![Python](https://img.shields.io/badge/Python-0a0a0b?style=flat-square&logo=python&logoColor=7ee2b8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0b?style=flat-square&logo=postgresql&logoColor=7ee2b8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0b?style=flat-square&logo=javascript&logoColor=7ee2b8)
+![HTML5](https://img.shields.io/badge/HTML5-0a0a0b?style=flat-square&logo=html5&logoColor=7ee2b8)
+![CSS3](https://img.shields.io/badge/CSS3-0a0a0b?style=flat-square&logo=css&logoColor=7ee2b8)
+![Git](https://img.shields.io/badge/Git-0a0a0b?style=flat-square&logo=git&logoColor=7ee2b8)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0a0b?style=flat-square&logo=githubactions&logoColor=7ee2b8)
+![Supabase](https://img.shields.io/badge/Supabase-0a0a0b?style=flat-square&logo=supabase&logoColor=7ee2b8)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0a0a0b?style=flat-square&logo=cloudflare&logoColor=7ee2b8)
+![Linux](https://img.shields.io/badge/Linux-0a0a0b?style=flat-square&logo=linux&logoColor=7ee2b8)
+
+### Formação
+
+**Bacharelado em Ciência da Computação** — Universidade de Passo Fundo (2026 — 2029, previsão)
+Algoritmos e Programação · Estrutura de Dados I · Banco de Dados I · Fundamentos de IA · Organização de Computadores · Circuitos Digitais · Robótica Computacional · Web Lab · IHC · Álgebra Linear · Matemática Discreta
 
 ---
 
