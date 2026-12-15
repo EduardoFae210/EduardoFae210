@@ -16,69 +16,43 @@
 
 ### Sobre mim
 
-Transformo o que estudo em software que funciona, pode ser testado e é fácil de explicar. Levo fundamentos de **algoritmos, estruturas de dados e banco de dados** para projetos reais — do terminal em C++ a um e-commerce publicado e em produção.
+Transformo o que estudo em software que funciona, pode ser testado e é fácil de explicar. Levo fundamentos de **algoritmos, estruturas de dados e banco de dados** para projetos reais — de uma linguagem de programação própria a aplicações web no ar.
 
 ```text
 curso   → Bacharelado em Ciência da Computação (UPF, 2026 — 2029)
 foco    → Desenvolvimento de Sistemas
-stack   → C++ · Python · PostgreSQL · JavaScript · Git
+stack   → C++ · Python · TypeScript/React · Node · PostgreSQL
 inglês  → B2 (CEFR)
 status  → aberto a estágio ✓
 ```
 
-### Em produção
+### No ar
 
-<a href="https://goldimportss.com.br"><img src="./gold-imports.jpg" width="100%" alt="Página inicial da Gold Imports" /></a>
-
-**[Gold Imports](https://goldimportss.com.br)** — e-commerce de chuteiras e tênis importados, no ar. Conduzi o projeto do levantamento de requisitos com o cliente até a publicação: catálogo com mais de 1.800 produtos e filtros, banco PostgreSQL no Supabase, painel administrativo, deploy na Cloudflare e pedido finalizado pelo WhatsApp. Desenvolvimento assistido por IA (Claude), com revisão e testes em cada entrega.
-
-`Supabase` `PostgreSQL` `Cloudflare` `React Router` `TypeScript`
+| | |
+|---|---|
+| **[Grana](https://github.com/EduardoFae210/grana-app)** · [demonstração ↗](https://eduardofae210.github.io/grana-app/) | **[Gold Imports](https://goldimportss.com.br)** · [site ↗](https://goldimportss.com.br) |
+| <a href="https://eduardofae210.github.io/grana-app/"><img src="https://raw.githubusercontent.com/EduardoFae210/grana-app/main/docs/painel.png" alt="Painel do Grana"></a> | <a href="https://goldimportss.com.br"><img src="./gold-imports.jpg" alt="Página inicial da Gold Imports"></a> |
+| App **full-stack** de finanças pessoais: React + TypeScript no front, API Node/Express com login JWT, SQLite e 22 testes nas duas pontas. Deploy automático no GitHub Pages. | **E-commerce em produção** com mais de 1.800 produtos: PostgreSQL no Supabase, painel administrativo e deploy na Cloudflare. Desenvolvimento assistido por IA, com revisão e testes. |
+| `React` `TypeScript` `Node` `Express` `JWT` `SQLite` `Vitest` | `Supabase` `PostgreSQL` `Cloudflare` `React Router` |
 
 ### Projetos
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/tech-store-system">Tech Store System</a></h4>
-      <p>Gestão de loja de informática: vendas com vários itens, estoque, busca, ordenação e banco relacional modelado do conceitual ao físico.</p>
-      <p><code>C++</code> <code>PostgreSQL</code> <code>JS</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/turma-track-cpp">TurmaTrack</a></h4>
-      <p>Desempenho de uma turma no terminal: matriz de notas, médias, situação acadêmica e ranking com Bubble Sort implementado à mão.</p>
-      <p><code>C++</code> <code>Algoritmos</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/estruturas-de-dados-cpp">Estruturas de Dados do zero</a></h4>
-      <p>Lista, pilha, fila, árvore de busca e tabela hash sem STL, com 69 testes, AddressSanitizer e benchmark que compara O(n), O(log n) e O(1).</p>
-      <p><code>C++</code> <code>Testes</code> <code>CI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/api-cotacoes-graos">API de Cotações de Grãos</a></h4>
-      <p>API REST de preços de soja, milho e trigo por praça, com estatísticas, média móvel calculada no banco com window function, autenticação por chave, 18 testes rodando em SQLite e PostgreSQL e Docker Compose.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>Docker</code> <code>GitHub Actions</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/classificador-doencas-milho">Doenças em Folhas de Milho (IA)</a></h4>
-      <p>Classifica ferrugem comum, helmintosporiose e cercosporiose a partir de fotos, com características de cor (HSV) e textura (LBP). Compara kNN, Random Forest e SVM com validação cruzada: <strong>94,5% de acurácia</strong> em 771 imagens de teste.</p>
-      <p><code>Python</code> <code>scikit-learn</code> <code>scikit-image</code> <code>Visão computacional</code></p>
-    </td>
-  </tr>
-</table>
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| **[Calango](https://github.com/EduardoFae210/calango-lang)** | Linguagem de programação em português com interpretador feito do zero: lexer, parser de descida recursiva, AST, escopos e closures. 40 testes | Python |
+| **[Compressor Huffman](https://github.com/EduardoFae210/huffman-cpp)** | Compacta qualquer arquivo com árvore de Huffman e manipulação de bits; fica a menos de 1% da entropia | C++17 |
+| **[Estruturas de Dados do zero](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** | Lista, pilha, fila, ABB e tabela hash sem STL, com 69 testes, AddressSanitizer e benchmark de complexidade | C++17 |
+| **[API de Cotações](https://github.com/EduardoFae210/api-cotacoes-graos)** | API REST com média móvel por window function, testada em SQLite e PostgreSQL, com Docker | Python · FastAPI · PostgreSQL |
+| **[Classificador de imagens](https://github.com/EduardoFae210/classificador-doencas-milho)** | Visão computacional clássica (cor + textura LBP) comparando kNN, Random Forest e SVM: 94,5% no teste | Python · scikit-learn |
+| **[Tech Store System](https://github.com/EduardoFae210/tech-store-system)** | Sistema de loja com banco relacional modelado do conceitual ao físico | C++ · PostgreSQL |
 
-Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp) em C++. Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
+Todos têm testes automatizados rodando no **GitHub Actions** a cada atualização.
 
 ### Construindo agora
 
-- [x] **[Estruturas de dados do zero (C++)](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** — lista, pilha, fila, árvore e tabela hash, com 69 testes, sanitizers e benchmark
-- [x] **[API de cotações de grãos](https://github.com/EduardoFae210/api-cotacoes-graos)** — FastAPI + PostgreSQL, média móvel com window function, testes em dois bancos e Docker
-- [x] **[Classificador de doenças do milho (IA)](https://github.com/EduardoFae210/classificador-doencas-milho)** — cor + textura LBP + SVM, 94,5% no teste
-- [ ] **Árvore AVL e grafos (C++)** — próximos capítulos do projeto de estruturas de dados
-- [ ] **Rede neural vs. SVM** — transfer learning no classificador de folhas
+- [ ] **Árvore AVL e grafos** no projeto de estruturas de dados
+- [ ] **Máquina virtual do Calango:** compilar para bytecode e executar numa máquina de pilha
+- [ ] **Grana em produção:** deploy da API com PostgreSQL e metas de gasto
 
 ### Como eu construo
 
@@ -103,6 +77,9 @@ Cada repositório mostra **o problema**, **as decisões**, **o que já funciona*
 ![CSS3](https://img.shields.io/badge/CSS3-0a0a0b?style=flat-square&logo=css&logoColor=7ee2b8)
 ![Git](https://img.shields.io/badge/Git-0a0a0b?style=flat-square&logo=git&logoColor=7ee2b8)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0a0a0b?style=flat-square&logo=scikitlearn&logoColor=7ee2b8)
+![React](https://img.shields.io/badge/React-0a0a0b?style=flat-square&logo=react&logoColor=7ee2b8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0b?style=flat-square&logo=typescript&logoColor=7ee2b8)
+![Node.js](https://img.shields.io/badge/Node.js-0a0a0b?style=flat-square&logo=nodedotjs&logoColor=7ee2b8)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0b?style=flat-square&logo=fastapi&logoColor=7ee2b8)
 ![Docker](https://img.shields.io/badge/Docker-0a0a0b?style=flat-square&logo=docker&logoColor=7ee2b8)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0a0b?style=flat-square&logo=githubactions&logoColor=7ee2b8)
