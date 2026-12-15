@@ -61,6 +61,13 @@ status  → aberto a estágio ✓
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>Docker</code> <code>GitHub Actions</code></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <h4><a href="https://github.com/EduardoFae210/classificador-doencas-milho">Doenças em Folhas de Milho (IA)</a></h4>
+      <p>Classifica ferrugem comum, helmintosporiose e cercosporiose a partir de fotos, com características de cor (HSV) e textura (LBP). Compara kNN, Random Forest e SVM com validação cruzada: <strong>94,5% de acurácia</strong> em 771 imagens de teste.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>scikit-image</code> <code>Visão computacional</code></p>
+    </td>
+  </tr>
 </table>
 
 Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp) em C++. Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
@@ -69,7 +76,9 @@ Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp)
 
 - [x] **[Estruturas de dados do zero (C++)](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** — lista, pilha, fila, árvore e tabela hash, com 69 testes, sanitizers e benchmark
 - [x] **[API de cotações de grãos](https://github.com/EduardoFae210/api-cotacoes-graos)** — FastAPI + PostgreSQL, média móvel com window function, testes em dois bancos e Docker
-- [ ] **Classificador de imagens (IA)** — identificação de doenças em folhas a partir de fotos
+- [x] **[Classificador de doenças do milho (IA)](https://github.com/EduardoFae210/classificador-doencas-milho)** — cor + textura LBP + SVM, 94,5% no teste
+- [ ] **Árvore AVL e grafos (C++)** — próximos capítulos do projeto de estruturas de dados
+- [ ] **Rede neural vs. SVM** — transfer learning no classificador de folhas
 
 ### Como eu construo
 
@@ -93,6 +102,7 @@ Cada repositório mostra **o problema**, **as decisões**, **o que já funciona*
 ![HTML5](https://img.shields.io/badge/HTML5-0a0a0b?style=flat-square&logo=html5&logoColor=7ee2b8)
 ![CSS3](https://img.shields.io/badge/CSS3-0a0a0b?style=flat-square&logo=css&logoColor=7ee2b8)
 ![Git](https://img.shields.io/badge/Git-0a0a0b?style=flat-square&logo=git&logoColor=7ee2b8)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0a0a0b?style=flat-square&logo=scikitlearn&logoColor=7ee2b8)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0b?style=flat-square&logo=fastapi&logoColor=7ee2b8)
 ![Docker](https://img.shields.io/badge/Docker-0a0a0b?style=flat-square&logo=docker&logoColor=7ee2b8)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0a0b?style=flat-square&logo=githubactions&logoColor=7ee2b8)
