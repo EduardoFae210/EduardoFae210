@@ -49,18 +49,18 @@ status  → aberto a estágio ✓
       <p><code>C++</code> <code>Algoritmos</code></p>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/EduardoFae210/inventario-ti-cpp">Inventário de TI</a></h4>
-      <p>Cadastro, busca, filtros e status de equipamentos, com validação de entradas que não trava o programa.</p>
-      <p><code>C++</code> <code>CLI</code></p>
+      <h4><a href="https://github.com/EduardoFae210/estruturas-de-dados-cpp">Estruturas de Dados do zero</a></h4>
+      <p>Lista, pilha, fila, árvore de busca e tabela hash sem STL, com 69 testes, AddressSanitizer e benchmark que compara O(n), O(log n) e O(1).</p>
+      <p><code>C++</code> <code>Testes</code> <code>CI</code></p>
     </td>
   </tr>
 </table>
 
-Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
+Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp) em C++. Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
 
 ### Construindo agora
 
-- [ ] **Estruturas de dados do zero (C++)** — lista, pilha, fila, árvore e tabela hash, com testes e comparação de desempenho
+- [x] **[Estruturas de dados do zero (C++)](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** — lista, pilha, fila, árvore e tabela hash, com 69 testes, sanitizers e benchmark
 - [ ] **API de cotações de grãos (Python + PostgreSQL)** — API REST com testes, Docker e integração contínua
 - [ ] **Classificador de imagens (IA)** — identificação de doenças em folhas a partir de fotos
 
