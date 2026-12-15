@@ -34,7 +34,7 @@ status  → aberto a estágio ✓
 
 `Supabase` `PostgreSQL` `Cloudflare` `React Router` `TypeScript`
 
-### Projetos acadêmicos
+### Projetos
 
 <table>
   <tr>
@@ -54,6 +54,13 @@ status  → aberto a estágio ✓
       <p><code>C++</code> <code>Testes</code> <code>CI</code></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="3" valign="top">
+      <h4><a href="https://github.com/EduardoFae210/api-cotacoes-graos">API de Cotações de Grãos</a></h4>
+      <p>API REST de preços de soja, milho e trigo por praça, com estatísticas, média móvel calculada no banco com window function, autenticação por chave, 18 testes rodando em SQLite e PostgreSQL e Docker Compose.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
 </table>
 
 Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp) em C++. Todos os projetos em C++ são compilados a cada push no **GitHub Actions** com `-Wall -Wextra -pedantic -Werror`.
@@ -61,7 +68,7 @@ Também: [Inventário de TI](https://github.com/EduardoFae210/inventario-ti-cpp)
 ### Construindo agora
 
 - [x] **[Estruturas de dados do zero (C++)](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** — lista, pilha, fila, árvore e tabela hash, com 69 testes, sanitizers e benchmark
-- [ ] **API de cotações de grãos (Python + PostgreSQL)** — API REST com testes, Docker e integração contínua
+- [x] **[API de cotações de grãos](https://github.com/EduardoFae210/api-cotacoes-graos)** — FastAPI + PostgreSQL, média móvel com window function, testes em dois bancos e Docker
 - [ ] **Classificador de imagens (IA)** — identificação de doenças em folhas a partir de fotos
 
 ### Como eu construo
@@ -86,6 +93,8 @@ Cada repositório mostra **o problema**, **as decisões**, **o que já funciona*
 ![HTML5](https://img.shields.io/badge/HTML5-0a0a0b?style=flat-square&logo=html5&logoColor=7ee2b8)
 ![CSS3](https://img.shields.io/badge/CSS3-0a0a0b?style=flat-square&logo=css&logoColor=7ee2b8)
 ![Git](https://img.shields.io/badge/Git-0a0a0b?style=flat-square&logo=git&logoColor=7ee2b8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0b?style=flat-square&logo=fastapi&logoColor=7ee2b8)
+![Docker](https://img.shields.io/badge/Docker-0a0a0b?style=flat-square&logo=docker&logoColor=7ee2b8)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0a0b?style=flat-square&logo=githubactions&logoColor=7ee2b8)
 ![Supabase](https://img.shields.io/badge/Supabase-0a0a0b?style=flat-square&logo=supabase&logoColor=7ee2b8)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0a0a0b?style=flat-square&logo=cloudflare&logoColor=7ee2b8)
