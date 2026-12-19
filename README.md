@@ -39,6 +39,7 @@ status  → aberto a estágio ✓
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
+| **[Grafo Lab](https://github.com/EduardoFae210/grafo-lab)** · [demo ↗](https://eduardofae210.github.io/grafo-lab/) | Visualizador interativo de BFS, DFS, Dijkstra, A* e Busca Gulosa com heap binária própria; 300 grades aleatórias provam que A* e Dijkstra sempre chegam ao custo mínimo | JavaScript |
 | **[Calango](https://github.com/EduardoFae210/calango-lang)** | Linguagem de programação em português com interpretador feito do zero: lexer, parser de descida recursiva, AST, escopos e closures. 40 testes | Python |
 | **[Compressor Huffman](https://github.com/EduardoFae210/huffman-cpp)** | Compacta qualquer arquivo com árvore de Huffman e manipulação de bits; fica a menos de 1% da entropia | C++17 |
 | **[Estruturas de Dados do zero](https://github.com/EduardoFae210/estruturas-de-dados-cpp)** | Lista, pilha, fila, ABB e tabela hash sem STL, com 69 testes, AddressSanitizer e benchmark de complexidade | C++17 |
@@ -50,7 +51,7 @@ Todos têm testes automatizados rodando no **GitHub Actions** a cada atualizaç�
 
 ### Construindo agora
 
-- [ ] **Árvore AVL e grafos** no projeto de estruturas de dados
+- [ ] **Árvore AVL** no projeto de estruturas de dados
 - [ ] **Máquina virtual do Calango:** compilar para bytecode e executar numa máquina de pilha
 - [ ] **Grana em produção:** deploy da API com PostgreSQL e metas de gasto
 
